@@ -1,0 +1,17 @@
+ip_sites :
+id_address ai,
+id_sites 
+ip_address varchar 15, 
+priority int
+
+schedules :
+id_schedules ai,
+schedules_day
+schedules_detail :
+id_item, id_sites, id_schedules
+
+sites :
+id_sites, sites_name, username, password, created
+
+sites_detail :
+id_detail, id_sites, peer_name,remote_address, pop_name, download, upload, test_date
